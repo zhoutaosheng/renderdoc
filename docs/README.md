@@ -4,7 +4,7 @@ This readme only covers the documentation. For general information about renderd
 
 ## Generating documentation
 
-Generating the documentation requires the same python version as was used to build the version of RenderDoc you are testing. On windows this is likely python 3.6 as that's what comes with the repository.
+Generating the documentation requires the same python version as was used to build the version of RenderDoc you are testing. On Windows this is typically Python 3.11 (see `qrenderdoc/Code/pyrenderdoc/python.props` and your `C:\Python311` or custom prefix).
 
 The documentation uses restructured text with [Sphinx](http://www.sphinx-doc.org/en/master/). Sphinx can be acquired via `pip install Sphinx`
 

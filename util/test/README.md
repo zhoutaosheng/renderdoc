@@ -25,7 +25,7 @@ On linux or Apple to run the tests you'll need to modify your `PATH` variable to
 
 ## Running tests
 
-Running the tests requires the same python version as was used to build the version of RenderDoc you are testing. On windows this is likely python 3.6 as that's what comes with the repository.
+Running the tests requires the same python version as was used to build the version of RenderDoc you are testing. On Windows this is typically Python 3.11 (see `qrenderdoc/Code/pyrenderdoc/python.props` and your `C:\Python311` or custom prefix).
 
 **NOTE:** For windows users you also need to match the bitness, so a 64-bit python install will be needed to test a 64-bit build of RenderDoc, and similarly for 32-bit.
 
